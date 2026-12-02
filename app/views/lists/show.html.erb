@@ -8,8 +8,8 @@
 <% if @list.image.attached? %>
   <%= image_tag @list.image, size: "300x300" %>
 <% else %>
-  <%= image_tag 'no_image_tag', size: "300x300" %>
+  <%= image_tag 'no_image.jpg', size: "300x300" %>
 <% end %>
 
 <%= link_to "編集", edit_list_path(@list.id) %>
-#<%= link_to "削除", destroy_list_path(@list.id), date: { turbo_methot: :delete, turbo_confirm:"本当に削除？" } %>
+<%= link_to "削除", list_path(@list),  data: { turbo_method: :delete, turbo_confirm: "本当に削除？" } %>
