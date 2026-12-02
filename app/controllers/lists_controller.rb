@@ -8,6 +8,7 @@ class ListsController < ApplicationController
     if @list.save
       redirect_to list_path(@list.id)
     else
+      #redirect_to new_list_path
       render :new, status: :unprocessable_entity
     end
   end

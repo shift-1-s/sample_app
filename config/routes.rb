@@ -10,5 +10,5 @@ Rails.application.routes.draw do
   delete 'lists/:id' => 'lists#destroy', as: 'destroy_list'
   get 'top' => "homes#top"
   get "up" => "rails/health#show", as: :rails_health_check
-  resources :list
+  resources :lists
 end
