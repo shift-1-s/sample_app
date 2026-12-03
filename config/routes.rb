@@ -1,14 +1,14 @@
 Rails.application.routes.draw do
-  get "lists/new"
-  post 'lists' => "lists#create"
-  get "lists" => "lists#index"
-  get "lists/index"
-  get 'lists/:id' => 'lists#show', as: 'list'
-  get "lists/:id/edit" => "lists#edit", as: "edit_list"
+  # get "lists/new"
+  # post 'lists' => "lists#create"
+  # get "lists" => "lists#index"
+  # get "lists/index"
+  # get 'lists/:id' => 'lists#show', as: 'list'
+  # get "lists/:id/edit" => "lists#edit", as: "edit_list"
+  # get 'top' => "homes#top"
+  # patch "lists/:id" => "lists#update", as: "update_list"
+  # delete 'lists/:id' => 'lists#destroy', as: 'destroy_list'
   get 'top' => "homes#top"
-  patch "lists/:id" => "lists#update", as: "update_list"
-  delete 'lists/:id' => 'lists#destroy', as: 'destroy_list'
-  get 'top' => "homes#top"
-  get "up" => "rails/health#show", as: :rails_health_check
+  # get "up" => "rails/health#show", as: :rails_health_check
   resources :lists
 end
